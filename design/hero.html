@@ -1,0 +1,101 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:JB;src:url(fonts/JetBrainsMono-400.ttf);font-weight:400}
+@font-face{font-family:JB;src:url(fonts/JetBrainsMono-500.ttf);font-weight:500}
+@font-face{font-family:JB;src:url(fonts/JetBrainsMono-700.ttf);font-weight:700}
+@font-face{font-family:JB;src:url(fonts/JetBrainsMono-800.ttf);font-weight:800}
+*{box-sizing:border-box;margin:0}
+html,body{background:transparent}
+body{width:1600px;height:640px;font-family:JB,monospace;color:#e8efe9}
+.card{position:relative;width:1600px;height:640px;border-radius:32px;overflow:hidden;background:#050806;border:1px solid #1c2a22}
+.aur{position:absolute;inset:0;background:
+ radial-gradient(900px 520px at 8% -10%,rgba(46,232,122,.30),transparent 62%),
+ radial-gradient(700px 520px at 92% 110%,rgba(224,64,208,.20),transparent 62%),
+ radial-gradient(620px 420px at 70% 0%,rgba(34,184,217,.13),transparent 65%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(46,232,122,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(46,232,122,.06) 1px,transparent 1px);background-size:56px 56px;
+ -webkit-mask-image:radial-gradient(ellipse 80% 90% at 55% 45%,#000 20%,transparent 78%)}
+.noise{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay}
+#g{position:absolute;left:760px;top:10px;width:840px;height:620px;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 100%)}
+.crumb{position:absolute;left:64px;top:44px;font-size:15px;color:#5f6b64;letter-spacing:.5px}
+.crumb b{color:#2ee87a;font-weight:500}
+.pill{position:absolute;left:64px;top:84px;display:flex;gap:12px}
+.pill span{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500;letter-spacing:1px;padding:9px 18px;border-radius:999px}
+.pill .a{color:#2ee87a;border:1px solid rgba(46,232,122,.55);background:rgba(46,232,122,.10)}
+.pill .a i{width:9px;height:9px;border-radius:50%;background:#2ee87a;box-shadow:0 0 12px 2px #2ee87a}
+.pill .b{color:#9aa6a0;border:1px solid rgba(154,166,160,.35);background:rgba(154,166,160,.06)}
+h1{position:absolute;left:58px;top:136px;font-size:142px;line-height:.98;font-weight:800;letter-spacing:-6px;
+ background:linear-gradient(180deg,#ffffff 0%,#d9efe2 50%,#2ee87a 135%);-webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 0 46px rgba(46,232,122,.28))}
+.ua{position:absolute;left:64px;top:430px;font-size:27px;font-weight:500;color:#2ee87a;letter-spacing:.5px}
+.ua em{font-style:normal;color:#3d5a49;margin:0 12px}
+.tag{position:absolute;left:64px;top:488px;font-size:22px;color:#9aa6a0}
+.tag b{color:#5f6b64;font-weight:400;margin-right:12px}
+.tag u{display:inline-block;width:11px;height:24px;background:#2ee87a;vertical-align:-4px;margin-left:8px;box-shadow:0 0 14px #2ee87a;text-decoration:none}
+.links{position:absolute;left:64px;bottom:44px;display:flex;gap:14px}
+.links a{font-size:18px;font-weight:500;color:#e8efe9;padding:13px 22px;border-radius:14px;border:1px solid #223229;background:rgba(18,26,21,.75);backdrop-filter:blur(6px)}
+.links a s{text-decoration:none;color:#2ee87a;margin-left:8px}
+.tick{position:absolute;color:#2a3a30;font-size:20px}
+</style>
+<div class="card">
+ <div class="aur"></div><div class="grid"></div>
+ <svg class="noise" width="1600" height="640"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+ <svg id="g" viewBox="0 0 840 620"></svg>
+ <div class="crumb">~/<b>payton-ggg</b>/profile.md</div>
+ <div class="pill"><span class="a"><i></i>FULLSTACK ENGINEER // AVAILABLE</span><span class="b">3+ YEARS EXP</span></div>
+ <h1>platon<br>marynych</h1>
+ <div class="ua">Платон Маринич<em>/</em>Маринич Платон</div>
+ <div class="tag"><b>&gt;</b>I build products by thinking in systems, not features<u></u></div>
+ <div class="links"><a>platon.best<s>↗</s></a><a>story.platon.best<s>↗</s></a></div>
+ <div class="tick" style="left:20px;top:14px">+</div><div class="tick" style="right:20px;top:14px">+</div>
+ <div class="tick" style="left:20px;bottom:10px">+</div><div class="tick" style="right:20px;bottom:10px">+</div>
+</div>
+<script>
+// ---------- skills network (deterministic force layout) ----------
+const COL={core:'#2ee87a',front:'#22b8d9',back:'#e040d0',tools:'#f5d90a'};
+const N=[
+ ['Full Stack','core',9],['TypeScript','core',6],['JavaScript','core',6],['Go','core',6],['SQL','core',5],
+ ['React','front',6],['Next.js','front',5],['Vue.js','front',4],['Tailwind','front',4],['Zustand','front',3],
+ ['NestJS','back',6],['Node.js','back',5],['Express','back',4],['REST APIs','back',5],['PostgreSQL','back',5],['MongoDB','back',4],['JWT','back',3],
+ ['Docker','tools',5],['GCP','tools',5],['Vercel','tools',4],['GitHub Actions','tools',4],['Chrome MV3','tools',4],['Stripe','tools',4],['Jest','tools',3]
+];
+const E=[['Full Stack','TypeScript'],['Full Stack','JavaScript'],['Full Stack','Go'],['Full Stack','SQL'],
+['TypeScript','React'],['TypeScript','Next.js'],['TypeScript','NestJS'],['TypeScript','Node.js'],['JavaScript','React'],['JavaScript','Vue.js'],['JavaScript','Node.js'],['JavaScript','Chrome MV3'],
+['React','Next.js'],['React','Zustand'],['React','Tailwind'],['Next.js','Vercel'],['Next.js','Tailwind'],['React','Jest'],
+['NestJS','REST APIs'],['NestJS','PostgreSQL'],['NestJS','JWT'],['Node.js','Express'],['Node.js','MongoDB'],['Express','REST APIs'],
+['Go','REST APIs'],['Go','GCP'],['Go','Docker'],['SQL','PostgreSQL'],['Docker','GCP'],['Docker','GitHub Actions'],['REST APIs','Stripe'],['GitHub Actions','Vercel']];
+const HOT=new Set(['Full Stack|Go','Go|REST APIs','REST APIs|PostgreSQL','Full Stack|TypeScript','TypeScript|NestJS']);
+let s=11;const rnd=()=>((s=(s*1664525+1013904223)>>>0)/4294967296);
+const W=840,H=620,P=70;
+const nodes=N.map(([id,cat,r],i)=>({id,cat,r:r*1.15+3,x:W/2+(rnd()-.5)*300,y:H/2+(rnd()-.5)*300,vx:0,vy:0,fixed:id==='Full Stack'}));
+const byId=Object.fromEntries(nodes.map(n=>[n.id,n]));
+nodes[0].x=W*0.52;nodes[0].y=H/2;
+for(let it=0;it<900;it++){
+ const a=1-it/900;
+ for(const n of nodes){ n.fx=0;n.fy=0;}
+ for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){
+  const A=nodes[i],B=nodes[j];let dx=A.x-B.x,dy=A.y-B.y;let d=Math.hypot(dx,dy)||1;
+  const f=(15000/(d*d)); A.fx+=dx/d*f;A.fy+=dy/d*f;B.fx-=dx/d*f;B.fy-=dy/d*f;}
+ for(const [a_,b_] of E){const A=byId[a_],B=byId[b_];let dx=B.x-A.x,dy=B.y-A.y;let d=Math.hypot(dx,dy)||1;const rest=(a_==='Full Stack'||b_==='Full Stack')?170:125;const f=(d-rest)*0.035;A.fx+=dx/d*f;A.fy+=dy/d*f;B.fx-=dx/d*f;B.fy-=dy/d*f;}
+ for(const n of nodes){n.fx+=(W*0.52-n.x)*0.004;n.fy+=(H/2-n.y)*0.004;
+  if(!n.fixed){n.vx=(n.vx+n.fx)*0.8;n.vy=(n.vy+n.fy)*0.8;n.x+=n.vx*a+n.vx*.2;n.y+=n.vy*a+n.vy*.2;}
+  n.x=Math.max(P,Math.min(W-P,n.x));n.y=Math.max(P,Math.min(H-P,n.y));}
+}
+const svg=document.getElementById('g');
+let out=`<defs><filter id="gl" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="gl2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter></defs>`;
+for(const [a,b] of E){const A=byId[a],B=byId[b];const hot=HOT.has(a+'|'+b)||HOT.has(b+'|'+a);
+ const c=hot?'#2ee87a':COL[A.cat];
+ if(hot) out+=`<line x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}" stroke="#2ee87a" stroke-width="5" opacity=".35" filter="url(#gl2)"/>`;
+ out+=`<line x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}" stroke="${c}" stroke-width="${hot?2.2:1.2}" opacity="${hot?.95:.28}"/>`;}
+for(const n of nodes){const c=COL[n.cat];const big=n.id==='Full Stack';
+ out+=`<circle cx="${n.x}" cy="${n.y}" r="${n.r*1.7}" fill="${c}" opacity="${big?.55:.30}" filter="url(#gl)"/>`;
+ out+=`<circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="${big?c:'#050806'}" stroke="${c}" stroke-width="${big?0:2.4}"/>`;
+ if(!big)out+=`<circle cx="${n.x}" cy="${n.y}" r="${Math.max(2,n.r*0.32)}" fill="${c}" opacity=".9"/>`;
+ out+=`<text x="${n.x}" y="${n.y+n.r+19}" text-anchor="middle" font-family="JB" font-size="${big?18:14.5}" font-weight="${big?700:500}" fill="${big?'#eafff2':c}" stroke="#050806" stroke-width="4.5" paint-order="stroke" stroke-linejoin="round" opacity="${big?1:.95}">${n.id}</text>`;}
+// legend
+const leg=[['Core','core'],['Front','front'],['Back','back'],['Tools','tools']];
+leg.forEach(([t,k],i)=>{out+=`<circle cx="${W-170+i*0}" cy="0" r="0"/>`;});
+svg.innerHTML=out;
+</script>

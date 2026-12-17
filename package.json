@@ -1,0 +1,13 @@
+{
+  "name": "profile-assets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "activity": "node scripts/render.mjs activity",
+    "hero": "node scripts/render.mjs hero"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "sharp": "^0.33.5"
+  }
+}

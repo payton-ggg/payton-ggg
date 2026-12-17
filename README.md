@@ -1,46 +1,45 @@
 <p align="center">
-  <img src="./card.svg" alt="GitHub activity card" width="100%" />
+  <img src="./assets/hero.webp" alt="Platon Marynych (Платон Маринич, Маринич Платон) — Full Stack Engineer" width="100%" />
 </p>
 
-<div align="center" style="display:grid;place-items:center;">
-    <h1>Hi there, my name is Platon</h1>
-    <p>
-        <b>
-             | <a href="https://t.me/quartzee">telegram</a> |
-             <a href="https://twitter.com/ggg_payton">x</a> |
-        </b>
-    </p>
-    <div style="display:flex; flex-direction: row;">
-          <a href="https://github.com/payton-ggg" rel="noreferrer"><img
-                src="https://gist.githubusercontent.com/qpwedev/eed15619e982c480ea9b0f14d3e564ad/raw/74042062aa0f7047696b8a2b54538d772d922beb/ton.svg"
-                alt="typescript" width="30" height="30" /></a>
-        <a href="https://github.com/payton-ggg" rel="noreferrer"><img
-                src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-                alt="python" width="30" height="30" /></a>
-        <a href="https://github.com/payton-ggg" rel="noreferrer"><img
-                src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"
-                alt="typescript" width="30" height="30" /></a>
-        <a href="https://github.com/payton-ggg" rel="noreferrer"><img
-                src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg"
-                alt="python" width="30" height="30" /></a>
-        <a href="https://github.com/payton-ggg" rel="noreferrer"><img
-                src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-                alt="react" width="30" height="30" /></a>
-        <a href="https://github.com/payton-ggg" rel="noreferrer"><img
-                src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg"
-                alt="docker" width="30" height="30" /></a>
-        <a href="https://github.com/payton-ggg" rel="noreferrer"><img
-                src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-                alt="python" width="30" height="30" /></a>
-    </div>
-</div>
+<p align="center">
+  <img src="./assets/activity.webp" alt="GitHub activity of Platon Marynych: contributions in the last 12 months" width="100%" />
+</p>
 
-<div align="center">
-    <img src="http://res.cloudinary.com/platon1gg/image/upload/v1727814376/s0cs9fb2m4vjxgvbyuuf.png" width="500px" />
-</div>
-<br />
-<div align="center">
-    <img src="https://www.codewars.com/users/payton-ggg/badges/large" alt="codewars"/>
-    <br />
-Маринич Платон / Platon Marynych
-</div>
+## Platon Marynych · Платон Маринич · Маринич Платон
+
+Full Stack Developer designing and building production-ready web applications across E-commerce, SaaS, content platforms and startups. Strong focus on frontend architecture (React / Next.js / TypeScript), scalable backend APIs (NestJS / Go / PostgreSQL), performance optimization and developer experience.
+
+**Платон Маринич** (Маринич Платон) — Full Stack розробник: React, Next.js, TypeScript, NestJS, Go, PostgreSQL.
+
+🌐 [platon.best](https://platon.best/) · 📖 [story.platon.best](https://story.platon.best/) · ✈️ [Telegram](https://t.me/quartzee) · 𝕏 [@ggg_payton](https://twitter.com/ggg_payton)
+
+## Experience
+
+- **Zernote**
+- **DevelopsToday**
+- **Ontheproduct**
+
+## Stack
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="36" height="36" />
+</p>
+
+TypeScript · JavaScript · React · Next.js · Vue · NestJS · Node.js · Go · PostgreSQL · MongoDB · Docker · GCP · Vercel
+
+<p align="center">
+  <img src="https://www.codewars.com/users/payton-ggg/badges/large" alt="Codewars" />
+</p>
+
+<p align="center">Маринич Платон / Platon Marynych</p>

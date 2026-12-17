@@ -1,0 +1,75 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:JB;src:url(fonts/JetBrainsMono-400.ttf);font-weight:400}
+@font-face{font-family:JB;src:url(fonts/JetBrainsMono-500.ttf);font-weight:500}
+@font-face{font-family:JB;src:url(fonts/JetBrainsMono-700.ttf);font-weight:700}
+@font-face{font-family:JB;src:url(fonts/JetBrainsMono-800.ttf);font-weight:800}
+*{box-sizing:border-box;margin:0}
+html,body{background:transparent}
+body{width:1600px;height:400px;font-family:JB,monospace;color:#e8efe9}
+.card{position:relative;width:1600px;height:400px;border-radius:32px;overflow:hidden;background:#050806;border:1px solid #1c2a22}
+.aur{position:absolute;inset:0;background:radial-gradient(700px 380px at 0% 0%,rgba(46,232,122,.22),transparent 65%),radial-gradient(600px 360px at 100% 100%,rgba(34,184,217,.10),transparent 65%)}
+.lab{font-size:14px;letter-spacing:2px;color:#5f6b64;font-weight:500}
+.left{position:absolute;left:56px;top:48px;width:430px}
+.num{font-size:128px;font-weight:800;letter-spacing:-6px;line-height:1;margin:18px 0 26px;
+ background:linear-gradient(180deg,#fff 0%,#9af3bf 60%,#2ee87a 130%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 36px rgba(46,232,122,.3))}
+.st{display:flex;gap:16px}
+.t{flex:1;border:1px solid #1f2d25;background:rgba(18,26,21,.7);border-radius:18px;padding:16px 20px}
+.t b{display:block;font-size:40px;font-weight:700;line-height:1.1;margin-top:6px}
+.t b small{font-size:16px;color:#5f6b64;font-weight:500;margin-left:6px}
+.t.g b{color:#2ee87a;text-shadow:0 0 20px rgba(46,232,122,.5)}
+.right{position:absolute;left:560px;top:48px;right:56px}
+.hd{display:flex;justify-content:space-between;margin-bottom:18px}
+.hd span:last-child{color:#2ee87a}
+#hm{position:relative;height:192px}
+.cell{position:absolute;width:15px;height:15px;border-radius:4px}
+.mon{position:absolute;top:-2px;font-size:12px;color:#5f6b64;letter-spacing:1px}
+.leg{position:absolute;right:56px;bottom:40px;display:flex;align-items:center;gap:8px;font-size:12px;color:#5f6b64;letter-spacing:1.5px}
+.leg i{width:14px;height:14px;border-radius:3px;display:inline-block}
+.foot{position:absolute;left:560px;bottom:40px;font-size:13px;color:#5f6b64;letter-spacing:1px}
+</style>
+<div class="card">
+ <div class="aur"></div>
+ <div class="left">
+  <div class="lab">CONTRIBUTIONS / LAST 12 MONTHS</div>
+  <div class="num" id="num">1,361</div>
+  <div class="st">
+   <div class="t g"><span class="lab">CURRENT STREAK</span><b><span id="cur">7</span><small>days</small></b></div>
+   <div class="t"><span class="lab">LONGEST STREAK</span><b><span id="lon">18</span><small>days</small></b></div>
+  </div>
+ </div>
+ <div class="right">
+  <div class="hd lab"><span id="per">ACTIVITY // DEC 2025 — DEC 2026</span><span id="hdl">@payton-ggg</span></div>
+  <div id="hm"></div>
+ </div>
+ <div class="foot">52 WEEKS · LIVE FROM GITHUB</div>
+ <div class="leg">LESS <i style="background:#0f1a14"></i><i style="background:#0e4a2a"></i><i style="background:#14783f"></i><i style="background:#1fb85c"></i><i style="background:#2ee87a;box-shadow:0 0 8px #2ee87a"></i> MORE</div>
+</div>
+<script>
+// Data is injected by scripts/render.mjs as window.DATA = {login,total,current,longest,weeks:[[{date,level,weekday}]]}
+const D=window.DATA;
+const M=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+const COL=['#0f1a14','#0e4a2a','#14783f','#1fb85c','#2ee87a'];
+const hm=document.getElementById('hm');
+const pitch=18.85,y0=44;
+if(D){
+ document.getElementById('num').textContent=D.total.toLocaleString('en-US');
+ document.getElementById('cur').textContent=D.current;
+ document.getElementById('lon').textContent=D.longest;
+ document.getElementById('hdl').textContent='@'+D.login;
+ const first=D.weeks[0][0].date, lastW=D.weeks[D.weeks.length-1], last=lastW[lastW.length-1].date;
+ const my=iso=>{const [y,m]=iso.split('-');return M[+m-1]+' '+y};
+ document.getElementById('per').textContent='ACTIVITY // '+my(first)+' — '+my(last);
+ let lastM=-1;
+ D.weeks.forEach((wk,w)=>{
+  const mo=+wk[0].date.split('-')[1]-1;
+  if(mo!==lastM){lastM=mo;const m=document.createElement('div');m.className='mon';m.style.left=(w*pitch)+'px';m.textContent=M[mo];hm.appendChild(m);}
+  for(const d of wk){
+   const c=document.createElement('div');c.className='cell';c.style.left=(w*pitch)+'px';c.style.top=(y0+d.weekday*pitch)+'px';c.style.background=COL[d.level];
+   if(d.level===4)c.style.boxShadow='0 0 10px rgba(46,232,122,.7)';
+   hm.appendChild(c);
+  }
+ });
+}
+</script>
