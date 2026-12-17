@@ -3,8 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "activity": "node scripts/render.mjs activity",
-    "hero": "node scripts/render.mjs hero"
+    "activity": "node scripts/render.mjs activity"
   },
   "dependencies": {
     "playwright": "^1.49.0",

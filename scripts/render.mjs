@@ -1,7 +1,7 @@
 // Renders design/*.html to assets/*.webp
 //   node scripts/render.mjs activity            -> fetches live data (needs GH_TOKEN, GH_USER) and renders assets/activity.webp
 //   node scripts/render.mjs activity data.json  -> renders from a saved JSON file instead of calling the API
-//   node scripts/render.mjs hero                -> renders assets/hero.webp (static design, rarely changes)
+//   (hero banner removed from README)
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -10,7 +10,7 @@ import sharp from "sharp";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const [target = "activity", dataFile] = process.argv.slice(2);
-const SIZES = { activity: [1600, 400], hero: [1600, 640] };
+const SIZES = { activity: [1600, 400], 
 if (!SIZES[target]) throw new Error(`unknown target: ${target}`);
 
 const LEVELS = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
