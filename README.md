@@ -1,4 +1,7 @@
-[![payton-ggg's GitHubCard](https://githubcard.com/payton-ggg.svg?d=F3Xt7hhOmr-u)](https://githubcard.com/payton-ggg/card?utm_source=github&utm_medium=readme)
+<p align="center">
+  <img src="./card.svg" alt="GitHub activity card" width="100%" />
+</p>
+
 <div align="center" style="display:grid;place-items:center;">
     <h1>Hi there, my name is Platon</h1>
     <p>
