@@ -40,14 +40,12 @@ I'm **Platon Marynych** (also written **Платон Маринич** or **Ма�
 
 ## Links
 
-| | |
-|---|---|
-| 🌐 Website | [platon.best](https://platon.best/) |
-| 📖 3D biography | [story.platon.best](https://story.platon.best/) |
-| 💻 GitHub | [github.com/payton-ggg](https://github.com/payton-ggg) |
-| ✈️ Telegram | [t.me/quartzee](https://t.me/quartzee) |
-| 𝕏 Twitter | [@ggg_payton](https://twitter.com/ggg_payton) |
-| ⚔️ Codewars | [payton-ggg](https://www.codewars.com/users/payton-ggg) |
+- **Website:** [platon.best](https://platon.best/)
+- **3D biography:** [story.platon.best](https://story.platon.best/)
+- **GitHub:** [github.com/payton-ggg](https://github.com/payton-ggg)
+- **Telegram:** [t.me/quartzee](https://t.me/quartzee)
+- **X (Twitter):** [@ggg_payton](https://twitter.com/ggg_payton)
+- **Codewars:** [payton-ggg](https://www.codewars.com/users/payton-ggg)
 
 <p align="center">
   <img src="./assets/activity.webp" alt="GitHub contribution activity of payton-ggg over the last 12 months" width="100%" />
