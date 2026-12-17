@@ -28,16 +28,6 @@
 
 I'm **Platon Marynych** (also written **Платон Маринич** or **Маринич Платон**), a full stack developer. I build web applications: React, Next.js and TypeScript on the frontend, NestJS, Go and PostgreSQL on the backend.
 
-> [!NOTE]
-> **Українською:** я Платон Маринич (Маринич Платон), full stack розробник. Створюю вебзастосунки на React, Next.js, TypeScript, NestJS, Go та PostgreSQL. Сайт-портфоліо: [platon.best](https://platon.best/).
-
-## Experience
-
-```ansi
-[1;32m01[0m  [1;37mZernote[0m
-[1;36m02[0m  [1;37mDevelopsToday[0m
-[1;35m03[0m  [1;37mOntheproduct[0m
-```
 
 ## Tech stack
 
