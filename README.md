@@ -1,49 +1,12 @@
-<h1 align="center">Platon Marynych · Платон Маринич</h1>
+<h1 align="center" style="color:#2ee87a;font-size:60px">Styled</h1>
+<p style="color:red;letter-spacing:4px">style attr</p>
+<div style="display:flex;background:#111">flex</div>
+<p align="center"><kbd>kbd</kbd> <mark>mark</mark> <ins>ins</ins> <sub>sub</sub> <sup>sup</sup> <samp>samp</samp> <code>code</code> <font color="red">font</font> <big>big</big> <tt>tt</tt></p>
+<table><tr><td align="center" width="50%" bgcolor="#111">cell</td></tr></table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="a.png"><img src="b.png" width="100" alt="x"></picture>
+<details open><summary><b>sum</b></summary>body</details>
 
-<p align="center">
-  <b>Full Stack Developer</b> · React · Next.js · TypeScript · NestJS · Go · PostgreSQL
-</p>
+> [!NOTE]
+> alert
 
-<p align="center">
-  <a href="https://platon.best/">platon.best</a> ·
-  <a href="https://story.platon.best/">story.platon.best</a> ·
-  <a href="https://t.me/quartzee">Telegram</a> ·
-  <a href="https://twitter.com/ggg_payton">X (Twitter)</a>
-</p>
-
-## About
-
-I'm **Platon Marynych** (also written **Платон Маринич** or **Маринич Платон**), a full stack developer. I build web applications: React, Next.js and TypeScript on the frontend, NestJS, Go and PostgreSQL on the backend.
-
-- Personal website and portfolio: [platon.best](https://platon.best/)
-- Interactive 3D biography: [story.platon.best](https://story.platon.best/)
-
-**Українською:** я Платон Маринич (Маринич Платон), full stack розробник. Створюю вебзастосунки на React, Next.js, TypeScript, NestJS, Go та PostgreSQL. Сайт-портфоліо: [platon.best](https://platon.best/).
-
-## Experience
-
-- **Zernote**
-- **DevelopsToday**
-- **Ontheproduct**
-
-## Tech stack
-
-- **Frontend:** React, Next.js, Vue.js, TypeScript, JavaScript, Tailwind CSS, Zustand
-- **Backend:** NestJS, Node.js, Express, Go, REST APIs, JWT
-- **Data:** PostgreSQL, MongoDB, SQL
-- **Infrastructure and tools:** Docker, Google Cloud (GCP), GitHub Actions, Vercel, Jest
-
-## Links
-
-| | |
-|---|---|
-| Website | [platon.best](https://platon.best/) |
-| 3D biography | [story.platon.best](https://story.platon.best/) |
-| GitHub | [github.com/payton-ggg](https://github.com/payton-ggg) |
-| Telegram | [t.me/quartzee](https://t.me/quartzee) |
-| X (Twitter) | [@ggg_payton](https://twitter.com/ggg_payton) |
-| Codewars | [payton-ggg](https://www.codewars.com/users/payton-ggg) |
-
-<p align="center">
-  <img src="./assets/activity.webp" alt="GitHub contribution activity of payton-ggg over the last 12 months" width="100%" />
-</p>
+<hr><span style="color:red">span</span> <a href="#x" style="color:red">link</a> <img src="https://x.y/a.svg" style="width:10px" width="20">
