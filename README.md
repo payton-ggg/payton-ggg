@@ -37,5 +37,5 @@
 <br />
 <div align="center">
     <img src="https://www.codewars.com/users/payton-ggg/badges/large" alt="codewars"/>
-</div>
 Маринич Платон / Platon Marynych
+</div>
